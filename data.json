@@ -122,14 +122,14 @@
     {
       "name": "Contact the BSA",
       "github": "https://github.com/nhsbsa/contact-the-bsa",
-      "nhsukFrontendVersion": "^10.5.2",
-      "nhsFrontendVersionPackageLock": "10.5.2"
+      "nhsukFrontendVersion": "^10.7.2",
+      "nhsFrontendVersionPackageLock": "10.7.2"
     },
     {
       "name": "Maternity Exemption (MatEx)",
       "github": "https://github.com/nhsbsa/nhsuk-matex",
-      "nhsukFrontendVersion": "^10.6.0",
-      "nhsFrontendVersionPackageLock": "10.6.1"
+      "nhsukFrontendVersion": "^10.7.2",
+      "nhsFrontendVersionPackageLock": "10.7.2"
     },
     {
       "name": "Exemption Checker",
