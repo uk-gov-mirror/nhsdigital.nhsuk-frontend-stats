@@ -20,7 +20,7 @@ The following table shows the current version of [NHSUK Frontend](https://github
 | [Help with Health Costs certificate manager](https://github.com/nhsbsa/hwhc-certificate-manager) | ^10.6.1 | 10.6.1 |
 | [Exemption Checker](https://github.com/nhsbsa/exemption-checker) | ^10.6.0 | 10.6.1 |
 | [HRT Prepayment Certificate](https://github.com/nhsbsa/HRT-PPC) | ^10.6.0 | 10.7.1 |
-| [Additional Pensions Calculator](https://github.com/nhsbsa/additional-pensions-calculator) | ^10.4.2 | 10.6.0 |
+| [Additional Pensions Calculator](https://github.com/nhsbsa/additional-pensions-calculator) | ^10.4.2 | 10.7.2 |
 | [MYS Pharmacy](https://github.com/nhsbsa/mys-pharmacy) | ^10.4.2 | 10.4.2 |
 | [Employing Authority Search](https://github.com/nhsbsa/Employing-Authority-Search) | ^10.3.1 | 10.4.2 |
 | [Help with Health Costs eligibility checker](https://github.com/nhsbsa/hwhc-eligibility-checker) | ^10.3.1 | 10.3.1 |

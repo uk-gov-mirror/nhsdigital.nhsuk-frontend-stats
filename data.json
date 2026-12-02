@@ -141,7 +141,7 @@
       "name": "Additional Pensions Calculator",
       "github": "https://github.com/nhsbsa/additional-pensions-calculator",
       "nhsukFrontendVersion": "^10.4.2",
-      "nhsFrontendVersionPackageLock": "10.6.0"
+      "nhsFrontendVersionPackageLock": "10.7.2"
     },
     {
       "name": "Pensions Redundancy Calculator",
