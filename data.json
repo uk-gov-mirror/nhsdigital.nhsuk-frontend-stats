@@ -116,8 +116,8 @@
     {
       "name": "HRT Prepayment Certificate",
       "github": "https://github.com/nhsbsa/HRT-PPC",
-      "nhsukFrontendVersion": "^10.6.0",
-      "nhsFrontendVersionPackageLock": "10.7.1"
+      "nhsukFrontendVersion": "^10.7.2",
+      "nhsFrontendVersionPackageLock": "10.7.2"
     },
     {
       "name": "Contact the BSA",
@@ -134,8 +134,8 @@
     {
       "name": "Exemption Checker",
       "github": "https://github.com/nhsbsa/exemption-checker",
-      "nhsukFrontendVersion": "^10.6.0",
-      "nhsFrontendVersionPackageLock": "10.6.1"
+      "nhsukFrontendVersion": "^10.7.2",
+      "nhsFrontendVersionPackageLock": "10.7.2"
     },
     {
       "name": "Additional Pensions Calculator",
