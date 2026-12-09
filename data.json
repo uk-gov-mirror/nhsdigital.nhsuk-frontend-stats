@@ -146,14 +146,14 @@
     {
       "name": "Pensions Redundancy Calculator",
       "github": "https://github.com/nhsbsa/pensions-redundancy-calculator",
-      "nhsukFrontendVersion": "^10.0.0",
-      "nhsFrontendVersionPackageLock": "10.0.0"
+      "nhsukFrontendVersion": "^10.7.2",
+      "nhsFrontendVersionPackageLock": "10.7.2"
     },
     {
       "name": "Employing Authority Search",
       "github": "https://github.com/nhsbsa/Employing-Authority-Search",
       "nhsukFrontendVersion": "^10.3.1",
-      "nhsFrontendVersionPackageLock": "10.4.2"
+      "nhsFrontendVersionPackageLock": "10.7.2"
     },
     {
       "name": "EHIC and GHIC",
